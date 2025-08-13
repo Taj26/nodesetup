@@ -1,0 +1,1 @@
+console.log("This is day two task");
